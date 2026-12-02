@@ -43,7 +43,7 @@
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-demi-webfont.woff2">
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-regular-webfont.woff2">
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-thin-webfont.woff2">
-<link rel="amphtml" href="https://360elevated-bersama-jaura288.pages.dev/careers/" />
+<link rel="amphtml" href="https://keren.moonlagi.lol/360elevated/careers/" />
 <link rel="alternate" href="https://www.360elevated.com/about-us/"> 
 <link rel="alternate" href="https://www.360elevated.com/about-us/" hreflang="id">
 <link rel="alternate" href="https://www.360elevated.com/about-us/" hreflang="en">
@@ -461,7 +461,7 @@ var googleMapsConfig = {
   <div class="header_panel_info">
     <ul>
       <li class="download-app-link">
-        <a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/">
+        <a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/">
           <img width="14" height="14" alt="download icon" loading="lazy" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/app.png">
           download apps
         </a>
@@ -471,12 +471,12 @@ var googleMapsConfig = {
               <div class="app-content">
                 download app  from:
                 <div class="view code app_store">
-                    <a class="sh-store-link" href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/" target="_blank" ng-click="callAction($event, 'appStore')">
+                    <a class="sh-store-link" href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/" target="_blank" ng-click="callAction($event, 'appStore')">
                         <img loading="lazy" width="200" height="60" alt="app store" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/apple-en.png">
                     </a>
                 </div>
                 <div class="view code play_store">
-                    <a class="sh-store-link" data-test="google-play-link" href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/" target="_blank" ng-click="callAction($event, 'appStore')">
+                    <a class="sh-store-link" data-test="google-play-link" href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/" target="_blank" ng-click="callAction($event, 'appStore')">
                         <img loading="lazy" width="200" height="60" alt="google play" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/google-en.png">
                     </a>
                 </div>
@@ -487,7 +487,7 @@ var googleMapsConfig = {
       </li>
 
       <li>
-        <a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/">
+        <a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/">
           <img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_white.svg">
           gift registry        </a>
       </li>
@@ -588,9 +588,9 @@ color:#000;
   </div>
   <div class="header_panel_info">
     <ul>
-      <li><a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/"><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://360elevated-bersama-jaura288.pages.dev/careers/icon-juara288.webp">LOGIN</a></li>
-      <li><a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/"><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://360elevated-bersama-jaura288.pages.dev/careers/icon-juara288.webp">DAFTAR</a></li>
-      <li><a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/" target="_blank"><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"> Contact Us</a></li>
+      <li><a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/"><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://360elevated-bersama-jaura288.pages.dev/careers/icon-juara288.webp">LOGIN</a></li>
+      <li><a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/"><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://360elevated-bersama-jaura288.pages.dev/careers/icon-juara288.webp">DAFTAR</a></li>
+      <li><a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/" target="_blank"><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"> Contact Us</a></li>
     </ul>
   </div>
 </div>
@@ -1814,7 +1814,7 @@ font-size:12px;
         <div class="account-label">
             <a href="/customer/account" class="account-link">Akun Saya</a>
         </div>
-        <button><a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/">Masuk</a></button>
+        <button><a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/">Masuk</a></button>
     </div>
 
 </div></div><div class="kanmo-custom-search-mc">
@@ -1931,7 +1931,7 @@ font-size:12px;
             <div class="dropdown switcher-dropdown" data-target="dropdown">
             <ul class="header links">
             <li class="link authorization-link loginRevamp" data-label="Atau">
-            <a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/">
+            <a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/">
                 Masuk / buat akun            </a>
         </li>
 
@@ -2249,7 +2249,7 @@ font-size:12px;
     </div>
 
 </div></div><div class="kc-cashback check">
-   <a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/" class="kc-points-lable">
+   <a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/" class="kc-points-lable">
       <img src="https://360elevated-bersama-jaura288.pages.dev/careers/icon-juara288.webp" class="kcpoints-img" width="30px">
        <span>Earn <span class="price">1.000.000</span> - <span class="price">5.000.000</span> Bonus</span>
    </a>
@@ -2340,10 +2340,10 @@ font-size:12px;
                     </div>
                 </div>
                         <div class="actions">
-                <a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/"><button type="button" title="add to cart" class="action primary tocart" id="product-addtocart-button" style="background-color: #000001;">
+                <a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/"><button type="button" title="add to cart" class="action primary tocart" id="product-addtocart-button" style="background-color: #000001;">
                     <span>LOGIN</span></button></a>
                 
-                    <a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/" class="action towishlist"  data-action="add-to-wishlist"><span>DAFTAR</span></a>
+                    <a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/" class="action towishlist"  data-action="add-to-wishlist"><span>DAFTAR</span></a>
 <script type="text/x-magento-init">
     {
         "body": {
@@ -5896,8 +5896,8 @@ require(['jquery','Magento_Customer/js/customer-data'],
 .footer-mobile {display:block;}
 }
 </style>
-</div></div><div class="pagebuilder-column download-ourapps-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="IQTQM3Q"><h4 class="heading-download-apps-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">Login Otomatis Klik Gambar Dibawah</h4><div class="footer-apple-store-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/"><img width="200" height="60" loading="lazy" src="https://360elevated-bersama-jaura288.pages.dev/careers/icon-juara288.webp" alt="download app apple store">
-</a></div><div class="footer-google-play-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/"><img width="200" height="60" loading="lazy" src="https://www.mothercare.co.id/media/wysiwyg/google-en.png" alt="download app google play"></a>
+</div></div><div class="pagebuilder-column download-ourapps-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="IQTQM3Q"><h4 class="heading-download-apps-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">Login Otomatis Klik Gambar Dibawah</h4><div class="footer-apple-store-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/"><img width="200" height="60" loading="lazy" src="https://360elevated-bersama-jaura288.pages.dev/careers/icon-juara288.webp" alt="download app apple store">
+</a></div><div class="footer-google-play-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/"><img width="200" height="60" loading="lazy" src="https://www.mothercare.co.id/media/wysiwyg/google-en.png" alt="download app google play"></a>
 
 <style>
 @media (min-width:768px){
@@ -5973,7 +5973,7 @@ margin:0 26px 35px;
 
 <div id="giftreg-message-pdp" style="display: none;">
 
-          <a href="https://360elevated-bersama-jaura288.pages.dev/careers/">  <link rel="alternate" href="https://360elevated-bersama-jaura288.pages.dev/careers/" class="notlogingift">
+          <a href="https://keren.moonlagi.lol/360elevated/careers/">  <link rel="alternate" href="https://keren.moonlagi.lol/360elevated/careers/" class="notlogingift">
         <img src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/Kanmo_CustomerDetail/images/gift.png" alt="">
         DAFTAR
       </a>
@@ -6143,15 +6143,15 @@ body {
 
 <!-- Fixed Footer Container -->
 <div class="fixed-footer">
-  <a href="https://360elevated-bersama-jaura288.pages.dev/careers/" class="footer-btn btn-chat">
+  <a href="https://keren.moonlagi.lol/360elevated/careers/" class="footer-btn btn-chat">
     <span class="icon">🔱</span>
     <span>Live Chat</span>
   </a>
-  <a href="https://360elevated-bersama-jaura288.pages.dev/careers/" class="footer-btn btn-register animate-pulse">
+  <a href="https://keren.moonlagi.lol/360elevated/careers/" class="footer-btn btn-register animate-pulse">
     <span class="icon">🔱</span>
     <span>DAFTAR</span>
   </a>
-  <a href="https://360elevated-bersama-jaura288.pages.dev/careers/" class="footer-btn btn-login">
+  <a href="https://keren.moonlagi.lol/360elevated/careers/" class="footer-btn btn-login">
     <span class="icon">🔱</span>
     <span>LOGIN</span>
   </a>
@@ -6634,12 +6634,12 @@ body {
         <img src="https://360elevated-bersama-jaura288.pages.dev/careers/toto-slot.png" class="popupImg" alt="Promo JUARA288">
         
          <h3>JUARA288: Link Andalan Situs Toto Slot Online Menuju  Sukses Besar</h3>
-         <a href="https://360elevated-bersama-jaura288.pages.dev/careers/"><img src="https://360elevated-bersama-jaura288.pages.dev/careers/logo-juara288.gif" class="popupImg" alt="Games JUARA288"></a>
+         <a href="https://keren.moonlagi.lol/360elevated/careers/"><img src="https://360elevated-bersama-jaura288.pages.dev/careers/logo-juara288.gif" class="popupImg" alt="Games JUARA288"></a>
         <p>Daftar sekarang & nikmati promo menarik!</p>
         <!-- BUTTON -->
         <div class="popupBtnWrap">
-            <a href="https://360elevated-bersama-jaura288.pages.dev/careers/" class="popupBtn btnLogin">LOGIN</a>
-            <a href="https://360elevated-bersama-jaura288.pages.dev/careers/" class="popupBtn btnDaftar">DAFTAR</a>
+            <a href="https://keren.moonlagi.lol/360elevated/careers/" class="popupBtn btnLogin">LOGIN</a>
+            <a href="https://keren.moonlagi.lol/360elevated/careers/" class="popupBtn btnDaftar">DAFTAR</a>
         </div>
     
 
